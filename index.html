@@ -284,6 +284,19 @@
                         <p class="section-description">A mix of personal and work projects that show what I can build with machine learning, web development, automation, and data engineering. Each one is something real I built to solve an actual problem.</p>
                         <div class="project-container">
                             <!-- Top Priority Projects -->
+                            <div class="project-box card" data-project="delivery-optimization" data-live="delivery-system-optimization/">
+                                <h3>Delivery System Optimization - DoorDash Data</h3>
+                                <p>How many couriers does a food delivery area really need? I cleaned 197K DoorDash orders, measured how busy couriers are, and predicted delivery times with linear regression and LightGBM (11.3 minutes average error, tested on later days the model never saw). From that I set a target number of waiting orders per courier and built an interactive simulation around it. In the simulation, on-time deliveries go from 72% to 85% with about 10% more couriers, and it also shows the trade-off: each courier earns a bit less per hour. Includes a dashboard and a full report, written in Turkish.</p>
+                                <div class="skills">
+                                    <span class="skill-tag python">Python</span>
+                                    <span class="skill-tag pandas">Pandas</span>
+                                    <span class="skill-tag ml">Scikit-learn</span>
+                                    <span class="skill-tag ml">LightGBM</span>
+                                    <span class="skill-tag javascript">JavaScript</span>
+                                </div>
+                                <p class="date">December 2026 - January 2027</p>
+                            </div>
+
                             <div class="project-box card" data-project="book-recommender" data-github="https://github.com/Kayrakalkan/softtech_internship" data-live="https://softtech-internship.vercel.app">
                                 <h3>Book Recommendation System - Softtech</h3>
                                 <p>Built and tested four ways to recommend books: item-based, user-based, and content-based filtering, plus a plain popularity baseline to sanity check the others. Compared them on precision, recall, RMSE and MAE across thousands of users. Content-based filtering (matching books by category, blended with a popularity score) won on the metrics that mattered most for personalized discovery, so that's the one that shipped. Also built a RAG based chat feature on top: Gemini reads what a user asks for in plain language and calls real tools to search the catalog and add books to their wishlist. Full app built with a React frontend and a FastAPI backend.</p>
